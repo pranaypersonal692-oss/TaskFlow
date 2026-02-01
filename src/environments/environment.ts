@@ -1,0 +1,8 @@
+export const environment = {
+    production: false,
+    apiUrl: "http://localhost:3000/api",
+    appName: "TaskFlow",
+    version: "1.0.0",
+    enableDebug: true,
+    cacheTimeout: 5 * 60 * 1000
+};
